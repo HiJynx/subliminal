@@ -1,0 +1,23 @@
+[package]
+name = "subliminal"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+description.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+arboard = { version = "3.7.0", default-features = false }
+directories = "6.0.0"
+eframe = { version = "0.37.0", features = ["glow"] }
+ignore = "0.4.33"
+rfd = { version = "0.17.2", default-features = false, features = ["xdg-portal"] }
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.154"
+subliminal-core = { version = "0.1.0", path = "../subliminal-core" }
+subliminal-plugin = { version = "0.1.0", path = "../subliminal-plugin" }
+
+[build-dependencies]
+winresource = "0.1.34"

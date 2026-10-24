@@ -1,0 +1,18 @@
+[workspace]
+resolver = "2"
+members = ["crates/subliminal-core", "crates/subliminal-plugin", "crates/subliminal"]
+default-members = ["crates/subliminal"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+authors = ["Subliminal contributors"]
+repository = "https://github.com/HiJynx/subliminal"
+description = "A fast, free, Sublime-style text editor written in Rust"
+rust-version = "1.95"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = true

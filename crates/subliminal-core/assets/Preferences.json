@@ -1,0 +1,53 @@
+// Subliminal default settings.
+// Copy any of these into your user Preferences.json to override them.
+{
+    // Editor font size in points.
+    "font_size": 14.0,
+
+    // Path to a .ttf/.otf font file to use instead of the built-in monospace font.
+    "font_file": null,
+
+    // Extra vertical space between lines, in points.
+    "line_padding": 4.0,
+
+    // Syntax color scheme. Run "UI: Select Color Scheme" to see the installed ones.
+    "color_scheme": "Monokai Extended",
+
+    "tab_size": 4,
+    "translate_tabs_to_spaces": true,
+
+    // Guess tab_size and translate_tabs_to_spaces from a file's contents when opening it.
+    "detect_indentation": true,
+
+    "auto_indent": true,
+
+    // Insert matching brackets and quotes automatically.
+    "auto_match_enabled": true,
+
+    "line_numbers": true,
+    "highlight_line": true,
+    "show_minimap": true,
+    "show_sidebar": true,
+
+    // Render spaces and tabs as faint dots and arrows.
+    "draw_white_space": false,
+
+    // Columns at which to draw vertical rulers, e.g. [80, 120].
+    "rulers": [],
+
+    "caret_blink": true,
+    "scroll_past_end": true,
+
+    "trim_trailing_white_space_on_save": false,
+    "ensure_newline_at_eof_on_save": false,
+
+    // Reopen the files and folders that were open when Subliminal last quit.
+    "hot_exit": true,
+
+    // Names skipped when indexing folders for the sidebar and Goto Anything.
+    "folder_exclude_patterns": [".git", ".svn", ".hg", "node_modules", "target", "__pycache__", ".venv"],
+    "file_exclude_patterns": ["*.pyc", "*.o", "*.obj", "*.exe", "*.dll", "*.so", "*.dylib", ".DS_Store"],
+
+    // Scale factor for the whole interface.
+    "ui_scale": 1.0
+}
